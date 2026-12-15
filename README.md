@@ -2,7 +2,7 @@
 
 **[WareRushAI](https://warerushai.com)** is **Outcome as a Service (OaaS)** for multichannel selling: scan or upload a product once and sell it everywhere — web shop, marketplaces, store and B2B — from one shared stock, with zero overselling. It grew out of the daily work of **[reBase](https://rebase.hu)**, the reCommerce business of Planet Home Kft., and runs in production there.
 
-- **600+ integrations:** 137 marketplaces · 36 web-shop engines · 56 invoicing providers · 76 Grade-A couriers · 10+ fulfillment / 3PL partners · 33+ feeds
+- **1,000+ integrations:** 137 marketplaces · 36 web-shop engines · 56 invoicing providers · 76 Grade-A couriers · 10+ fulfillment / 3PL partners · 33+ feeds
 - **18 languages** with native support · **213 built-in categories**
 
 **Links**
